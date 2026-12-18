@@ -431,3 +431,79 @@ footer a:hover {
     opacity: 1;
     transform: translateY(0);
 }
+
+/* ===== Dark content area (About → Gallery) ===== */
+body {
+    background-color: #0B1F33;
+}
+
+main {
+    --card-bg: #112B44;
+    --heading-color: #3DD6BC;
+    --text-main: #E8EEF3;
+    --text-muted: #B8C5D1;
+}
+
+main section {
+    background-color: #112B44;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+main section h2 {
+    color: #FFFFFF;
+    border-bottom-color: var(--secondary-color);
+}
+
+main section p,
+main .education li,
+main .education ul {
+    color: var(--text-muted);
+}
+
+main strong {
+    color: var(--text-main);
+}
+
+/* Education & project cards */
+main .education,
+main .project {
+    background-color: #163554;
+    border-left-color: var(--secondary-color);
+}
+
+main .education h3,
+main .project h3 {
+    color: #3DD6BC;
+}
+
+main .education:hover,
+main .project:hover {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Skill badges */
+main .skill-badge {
+    background-color: #0E2840;
+    color: var(--text-main);
+    border: 1px solid var(--secondary-color);
+}
+
+main .skill-badge i {
+    color: #3DD6BC;
+}
+
+main .skill-badge:hover {
+    background-color: var(--secondary-color);
+    color: #FFFFFF;
+}
+
+main .skill-badge:hover i {
+    color: #FFFFFF;
+}
+
+/* Gallery */
+main .gallery-item {
+    background-color: #0E2840;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
